@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro issue-triage % python evaluate.py issue-triage-lora
+$ python evaluate.py issue-triage-lora
 W1021 01:06:52.010000 44627 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
 Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 11758.90it/s]
 finetuned accuracy: 68.9%   unparseable answers: 0

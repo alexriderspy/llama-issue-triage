@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro issue-triage % python data/fetch_issues.py
+$ python data/fetch_issues.py
 bug 300
 feature request 298
 usage 299

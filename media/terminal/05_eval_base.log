@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro issue-triage % python evaluate.py
+$ python evaluate.py
 W1021 01:15:23.456000 45009 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
 Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]Loading weights: 100%|██████████| 146/146 [00:00<00:00, 3488.17it/s]
 base accuracy: 23.9%   unparseable answers: 3

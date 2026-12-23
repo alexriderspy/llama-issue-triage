@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro issue-triage % python explore_tokenizer.py
+$ python explore_tokenizer.py
 {'input_ids': [128000, 85, 4178, 44, 37237, 994, 358, 2865, 445, 81101], 'attention_mask': [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]}
 torch.Size([3, 10])
 tensor([[128000,     85,   4178,     44,  37237,    994,    358,   2865,    445,
